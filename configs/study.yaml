@@ -1,0 +1,35 @@
+﻿data: data
+seed: 42
+epochs: 3
+batch_size: 64
+groups:
+  - a05 a10 a20 x07
+  - a07 a16 x01 x30
+  - a19 x05 x08 x25
+  - b02 b03 x16 x21
+  - c01 x17 x22 x35
+  - a08 a13 x20
+  - a15 x27 x28
+  - c05 c06 x33
+  - a02 x14
+  - a03 x19
+  - a06 x15
+  - a17 x12
+  - b01 x03
+  - b05 x11
+  - c03 x04
+  - c04 x29
+  - c07 x34
+  - c10 x18
+  - a01 a14
+  - a04 a12
+  - a09 a18
+  - b04 c08
+  - c02 c09
+  - a11
+  - x06 x24
+  - x09 x23
+  - x13 x26
+  - x31 x32
+  - x02
+  - x10
