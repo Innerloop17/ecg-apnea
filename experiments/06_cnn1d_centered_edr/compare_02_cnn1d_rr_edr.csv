@@ -1,0 +1,2 @@
+reference,paired_minutes,groups,delta_AP,lower,upper
+02_cnn1d_rr_edr,29450,30,0.015676561815552992,-0.04989859360712572,0.08772306575831484
