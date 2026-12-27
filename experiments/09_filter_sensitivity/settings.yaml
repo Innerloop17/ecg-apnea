@@ -1,0 +1,16 @@
+﻿seed: 42
+epochs: 3
+batch_size: 64
+model: cnn2d_rr_relative_edr_power
+folds: frozen_inferred_participants
+policies:
+  - {name: original, rr_min: 0.3, rr_max: 2.0, local_tolerance: null, max_gap_s: 3}
+  - {name: local10_gap3, rr_min: 0.4, rr_max: 2.0, local_tolerance: 0.10, max_gap_s: 3}
+  - {name: local20_gap2, rr_min: 0.4, rr_max: 2.0, local_tolerance: 0.20, max_gap_s: 2}
+  - {name: local20_gap3, rr_min: 0.4, rr_max: 2.0, local_tolerance: 0.20, max_gap_s: 3}
+  - {name: local20_gap5, rr_min: 0.4, rr_max: 2.0, local_tolerance: 0.20, max_gap_s: 5}
+  - {name: local30_gap3, rr_min: 0.4, rr_max: 2.0, local_tolerance: 0.30, max_gap_s: 3}
+evaluations:
+  native: train_and_evaluate_on_each_policy_eligible_windows
+  matched: train_and_evaluate_on_the_same_intersection_for_all_policies
+interpretation: exploratory_sensitivity_not_outer_test_hyperparameter_selection
