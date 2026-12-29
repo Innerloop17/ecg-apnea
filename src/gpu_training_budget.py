@@ -20,7 +20,7 @@ EPOCHS = (3, 10, 30)
 DEVICE = torch.device("cuda")
 
 
-def fit_fold(features, labels, train, test, settings, build_model, epochs=EPOCHS):
+def fit_fold(features, labels, train, test, settings, build_model, epochs=EPOCHS, checkpoint=None):
     torch.manual_seed(settings["seed"])
     model = build_model(features.shape[1]).to(DEVICE)
     optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
@@ -63,6 +63,9 @@ def fit_fold(features, labels, train, test, settings, build_model, epochs=EPOCHS
                 scores[epoch] = torch.cat([
                     model(batch).sigmoid() for batch in test_features.split(batch_size)
                 ]).cpu().numpy()
+    if checkpoint is not None:
+        torch.save(dict(state={name: value.cpu() for name, value in model.state_dict().items()},
+                        mean=mean.cpu(), scale=scale.cpu()), checkpoint)
     return scores, timings
 
 
