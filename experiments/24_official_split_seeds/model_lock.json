@@ -1,0 +1,27 @@
+{
+  "model": "stft",
+  "threshold": 0.3033984899520874,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "preprocessing": "clean",
+  "training": "all 35 official learning recordings",
+  "selection": "learning out-of-fold pooled and within-night AP; paired seeds",
+  "ensemble": "arithmetic mean of seed probabilities",
+  "locked_utc": "2026-12-30T11:31:45.419523+00:00",
+  "weights": {
+    "stft_42.pt": "9501d0aef8691f2d10174fdbcea9d9f4e7fbafd969ec3983286fb9e7b7b62058",
+    "stft_123.pt": "2f7fe2b402b5e223c3ece31c40180e603510fd51ddaaa38db00e3402a51d4657",
+    "stft_2026.pt": "7da12ce6f85d6ae1869ac831f386c776650d4459cf33c1a0ae16ea77e943587b"
+  },
+  "splits_sha256": "11ea3a0a87193ee3e65135bec652a3ae2ccf2ecf4dbb6ff90b709b9b3fb66d4d",
+  "protocol_sha256": "3c6d05c4fbdc330af25c5bfc7bd3e5072daf1251021a8cb47bac81b682b13153",
+  "python": "3.10.14",
+  "torch": "2.7.1+cu118",
+  "cuda": "11.8",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "sklearn": "1.7.2",
+  "deterministic_algorithms": true
+}
