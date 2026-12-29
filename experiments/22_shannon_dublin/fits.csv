@@ -1,0 +1,3 @@
+model,epoch,train_minutes,validation_minutes,source_threshold,source_validation_balanced_accuracy,fit_seconds
+stft,10,25408,4042,0.18590382,0.8489293979513892,10.435456199997134
+shannon,10,25408,4042,0.30884546,0.8459495848604982,10.363669199996366
