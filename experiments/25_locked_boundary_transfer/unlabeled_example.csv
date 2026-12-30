@@ -1,0 +1,2 @@
+record,minute,has_expert_label,last_labeled_minute,score,threshold,decision
+a04,492,False,491,0.6387795209884644,0.3033984899520874,A

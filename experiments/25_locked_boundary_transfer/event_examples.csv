@@ -1,0 +1,3 @@
+record,minute,score,decision,reference,event,onset_s,end_s,onset_clock,figure
+ucddb002,226,0.1425617784261703,N,A,APNEA-O,13560,13579,03:57:04,ucddb002_m226_false_negative.png
+ucddb002,295,0.3314883410930633,A,A,APNEA-O,17685,17701,05:05:49,ucddb002_m295_true_positive.png
