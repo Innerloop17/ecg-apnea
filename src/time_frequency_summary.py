@@ -18,7 +18,6 @@ NAMES = {"stft": "STFT", "cwt": "Morlet CWT", "fusion": "STFT + CWT"}
 
 
 def draw_maps():
-    # The same five-minute excerpt shown in the previous EDR report.
     window = torch.from_numpy(np.load("cache/x01.npy")[:, 300 * 240 : 305 * 240])[None]
     stft = to_spectrogram(window)[0].numpy()
     cwt = cwt_map(window, morlet_spectrum(window.device))[0].numpy()

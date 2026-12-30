@@ -35,7 +35,6 @@ def run(spectral: bool = False) -> None:
     if spectral:
         inputs = torch.cat([spectral_map(batch) for batch in inputs.split(128)])
         edr = inputs[:, 1]
-        # Keep spectral contrasts but discard the EDR map's overall power level.
         edr -= edr.mean(dim=(1, 2), keepdim=True)
         model = spectral_network
         folder = ROOT / "07_cnn2d_relative_edr_power"

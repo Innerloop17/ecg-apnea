@@ -24,3 +24,10 @@ AGENTS.md
 !/experiments/14_stft_cwt_fusion/x01_maps.png
 !/experiments/15_wavelet_sweep/wavelet_ranking.png
 !/experiments/16_operating_points/threshold_outcomes.png
+!/experiments/17_edr_validation/agreement_by_record.png
+!/experiments/17_edr_validation/aligned_example.png
+!/experiments/analysis_coverage_and_errors/a04_missed_minute_ecg_stft.png
+!/experiments/23_beat_annotation_audit/beat_audit.png
+!/experiments/25_locked_boundary_transfer/*.png
+!/experiments/26_frozen_patch_probe/participant_budgets.png
+!/experiments/27_context_rr_factorial/context_and_filter.png

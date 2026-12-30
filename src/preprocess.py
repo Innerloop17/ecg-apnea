@@ -42,7 +42,6 @@ def prepare(folder: Path, name: str) -> pd.DataFrame:
         butter(3, [0.5, 40], fs=fs, btype="bandpass", output="sos"),
         record.p_signal[:, 0],
     )
-    # Refine the published QRS locations to the strongest nearby deflection.
     peaks = []
     for sample in wfdb.rdann(path, "qrs").sample:
         left = max(0, sample - 6)
